@@ -115,6 +115,6 @@ On first-time run, the products listing in the database will be empty.
 To test the Admin features, sign in using the following developer credentials. 
 
 - **Email**: `belginlino485@gmail.com`
-- **Password**: `Admin123`
+- **Password**: `====`
 
 *Note: The platform is configured to detect this email on login/registration and automatically seed the `admin` role in your Firestore `/users` document.*
